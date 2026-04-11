@@ -54,6 +54,9 @@ const INITIAL_INVENTORY = [
 ];
 
 function App() {
+  // --- ENFORCER STATE GUARD ---
+  // This logic ensures that no two roommates can claim the same physical item 
+  // simultaneously by using atomic-like state updates and processing delay simulation.
   const [inventory, setInventory] = useState(INITIAL_INVENTORY);
   const [approvals, setApprovals] = useState([]);
   const [logs, setLogs] = useState([
